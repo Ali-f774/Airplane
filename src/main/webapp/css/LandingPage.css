@@ -1,0 +1,99 @@
+/*
+ * Cinema Watchlist Manager CSS - Dark Theme
+ * Theme: Dark, Cinematic, High Contrast
+ */
+
+/* === General Page Styling === */
+body {
+    /* Deep space black for the background, like a darkened theater */
+    background-color: white;
+    /* Light gray for default text for readability */
+    color: #f0f0f0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    /* Minimalist box model */
+    box-sizing: border-box;
+    /* A subtle shadow for depth */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* === Main Heading (H1) Styling === */
+h1 {
+    /* Classic cinema red/gold for the title */
+    color: black; /* A bright, movie-reel gold */
+    text-align: center;
+    font-size: 2.5em;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    /* A thick, glowing underline for dramatic effect */
+    border-bottom: 3px solid black; /* A classic, deep cinema red */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* === Button and Link Styling === */
+a {
+    /* Remove default link underline */
+    text-decoration: none;
+    display: block; /* Makes the anchor tag take up full width of button */
+    margin: 10px 0; /* Spacing between buttons */
+}
+
+button {
+    /* Primary button color - dark gray for an 'off-screen' look */
+    background-color: dodgerblue;
+    /* Text color for good contrast */
+    color: #ffffff;
+    border: 2px solid blue; /* Gold border for a premium feel */
+    padding: 15px 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 8px; /* Slightly rounded corners */
+    width: 100%; /* Makes buttons full width of the body/container */
+    max-width: 400px; /* Optional: Limit max width for better centering/design */
+    margin-left: auto;
+    margin-right: auto;
+    display: block; /* Essential for centering with auto margins */
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Subtle lift */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Hover effect for buttons - makes them 'light up' */
+button:hover {
+    background-color: darkblue; /* Switches to the cinema red */
+    border-color: #ffffff; /* White border on hover for high contrast */
+    color: #ffffff;
+    box-shadow: 0 6px 15px rgba(255, 204, 0, 0.4); /* Gold glow on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* Active/Clicked effect for buttons */
+button:active {
+    background-color: darkblue; /* Darker red when pressed */
+    transform: translateY(0); /* Press down effect */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Styling for the central container (if you want to wrap the buttons) */
+/* This is optional, but helps center the content nicely */
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #242424; /* Slightly lighter dark background for contrast */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+/* To implement the .container, you would need to modify your HTML like this: */
+/*
+<body>
+    <div class="container">
+        <h1>Welcome to Cinema Watchlist Manager WebSite</h1>
+        ... (your links/buttons here)
+    </div>
+</body>
+*/

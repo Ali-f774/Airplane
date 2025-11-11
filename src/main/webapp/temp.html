@@ -1,0 +1,183 @@
+<html lang="en"><head><style>body {transition: opacity ease-in 0.2s; }
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; }
+</style>
+    <meta charset="UTF-8">
+    <title>AdminPanel</title>
+    <link rel="stylesheet" href="/css/Register.css">
+</head>
+<body style="background-image: url('bg.jpg')">
+<div>
+    <h1>ADD Ticket</h1><br>
+</div>
+<div>
+    <form id="form">
+        <label for="companyName">CompanyName</label><br>
+        <input id="companyName" name="companyName" type="text" required="">
+        <br>
+        <label for="departure">Departure City</label><br>
+        <select name="departure" id="departure" required="">
+
+            <option value="Tehran">Tehran</option>
+
+            <option value="Mashhad">Mashhad</option>
+
+            <option value="Shiraz">Shiraz</option>
+
+            <option value="Isfahan">Isfahan</option>
+
+            <option value="Tabriz">Tabriz</option>
+
+            <option value="Jazireh Kish">Jazireh Kish</option>
+
+            <option value="Ahvaz">Ahvaz</option>
+
+            <option value="Bandar Abbas">Bandar Abbas</option>
+
+            <option value="Jazireh Qeshm">Jazireh Qeshm</option>
+
+            <option value="Bushehr">Bushehr</option>
+
+            <option value="Zahedan">Zahedan</option>
+
+            <option value="Ardabil">Ardabil</option>
+
+            <option value="Gorgan">Gorgan</option>
+
+            <option value="Rasht">Rasht</option>
+
+            <option value="Kerman">Kerman</option>
+
+            <option value="Kermanshah">Kermanshah</option>
+
+            <option value="Urmia">Urmia</option>
+
+            <option value="Yazd">Yazd</option>
+
+            <option value="Chabahar">Chabahar</option>
+
+            <option value="Asaluyeh">Asaluyeh</option>
+
+            <option value="Sari">Sari</option>
+
+            <option value="Lar">Lar</option>
+
+            <option value="Ilam">Ilam</option>
+
+            <option value="Dezful">Dezful</option>
+
+            <option value="Birjand">Birjand</option>
+
+            <option value="Abadan">Abadan</option>
+
+            <option value="Nowshahr">Nowshahr</option>
+
+            <option value="Sabzevar">Sabzevar</option>
+
+            <option value="Yasuj">Yasuj</option>
+
+            <option value="Gachsaran">Gachsaran</option>
+
+            <option value="Zabol">Zabol</option>
+
+            <option value="Bojnurd">Bojnurd</option>
+
+            <option value="Khorramabad">Khorramabad</option>
+
+            <option value="Sanandaj">Sanandaj</option>
+
+        </select>
+        <br>
+        <label for="destination">Destination City</label><br>
+        <select name="destination" id="destination" required="">
+
+            <option value="Tehran">Tehran</option>
+
+            <option value="Mashhad">Mashhad</option>
+
+            <option value="Shiraz">Shiraz</option>
+
+            <option value="Isfahan">Isfahan</option>
+
+            <option value="Tabriz">Tabriz</option>
+
+            <option value="Jazireh Kish">Jazireh Kish</option>
+
+            <option value="Ahvaz">Ahvaz</option>
+
+            <option value="Bandar Abbas">Bandar Abbas</option>
+
+            <option value="Jazireh Qeshm">Jazireh Qeshm</option>
+
+            <option value="Bushehr">Bushehr</option>
+
+            <option value="Zahedan">Zahedan</option>
+
+            <option value="Ardabil">Ardabil</option>
+
+            <option value="Gorgan">Gorgan</option>
+
+            <option value="Rasht">Rasht</option>
+
+            <option value="Kerman">Kerman</option>
+
+            <option value="Kermanshah">Kermanshah</option>
+
+            <option value="Urmia">Urmia</option>
+
+            <option value="Yazd">Yazd</option>
+
+            <option value="Chabahar">Chabahar</option>
+
+            <option value="Asaluyeh">Asaluyeh</option>
+
+            <option value="Sari">Sari</option>
+
+            <option value="Lar">Lar</option>
+
+            <option value="Ilam">Ilam</option>
+
+            <option value="Dezful">Dezful</option>
+
+            <option value="Birjand">Birjand</option>
+
+            <option value="Abadan">Abadan</option>
+
+            <option value="Nowshahr">Nowshahr</option>
+
+            <option value="Sabzevar">Sabzevar</option>
+
+            <option value="Yasuj">Yasuj</option>
+
+            <option value="Gachsaran">Gachsaran</option>
+
+            <option value="Zabol">Zabol</option>
+
+            <option value="Bojnurd">Bojnurd</option>
+
+            <option value="Khorramabad">Khorramabad</option>
+
+            <option value="Sanandaj">Sanandaj</option>
+
+        </select>
+        <br>
+        <label for="departureTime">Departure Time</label>
+        <input id="departureTime" name="departureTime" type="datetime-local" required="">
+        <br>
+        <label for="destinationTime">Destination Time</label>
+        <input id="destinationTime" name="destinationTime" type="datetime-local" required="">
+        <br>
+        <label for="price">Price</label>
+        <input id="price" name="price" type="number" required="">
+        <br>
+        <label for="quantity">Quantity</label>
+        <input id="quantity" name="quantity" type="number" min="10" max="100" step="1" required="">
+        <br>
+        <div style="display: flex;justify-content: space-between;width: 60%;margin-left: 20%">
+            <input style="margin-left: 0" type="submit" value="Login"><div id="alert" style="width: 300px;height: 50px;"></div>
+        </div>
+    </form>
+</div>
+
+<script src="../scripts/admin_panel.js"></script>
+
+</body></html>

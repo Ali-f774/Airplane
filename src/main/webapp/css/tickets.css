@@ -1,0 +1,104 @@
+/* تنظیمات پایه برای خوانایی بهتر */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* استایل‌دهی به بخش سرصفحه (عنوان‌ها و مسیر) */
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    /* پس‌زمینه نیمه‌شفاف برای خوانایی بهتر روی تصویر پس‌زمینه */
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    color: #0056b3; /* آبی پررنگ */
+    margin-bottom: 5px;
+    font-size: 2.2em;
+}
+
+h2 {
+    color: #28a745; /* سبز جذاب */
+    font-weight: 500;
+    font-size: 1.4em;
+}
+
+/* خط جداکننده زیبا */
+hr {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #007bff, rgba(0, 0, 0, 0));
+    width: 80%;
+    margin: 25px auto;
+}
+
+/* استایل‌دهی به جدول */
+table {
+    width: 85%;
+    margin: 30px auto; /* در مرکز قرار دادن با فاصله از بالا */
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* سایه عمیق‌تر و جذاب‌تر */
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden; /* برای اعمال border-radius به محتوای جدول */
+}
+
+/* سربرگ جدول */
+thead {
+    background-color: #007bff; /* آبی اصلی */
+    color: white;
+    text-align: center;
+}
+
+th {
+    padding: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* سلول‌های داده */
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e9ecef; /* خطوط افقی بسیار نازک */
+    text-align: center;
+    font-size: 0.95em;
+}
+
+/* تراز چپ برای اولین ستون (Route) */
+th:first-child, td:first-child {
+    text-align: left;
+}
+
+/* رنگ متناوب برای ردیف‌ها */
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* جلوه هنگام نگه داشتن ماوس */
+tbody tr:hover {
+    background-color: #e2f0ff; /* آبی بسیار روشن برای هایلایت */
+    cursor: default;
+    transform: scale(1.01); /* جلوه کمی بزرگتر شدن */
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* استایل برای اعداد (قیمت و موجودی) */
+td:nth-child(5), /* Price */
+td:nth-child(6)  /* Stock */
+{
+    font-weight: bold;
+    color: #d9534f; /* قرمز برای جلب توجه به قیمت/موجودی */
+}

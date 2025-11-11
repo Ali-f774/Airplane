@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="../css/Register.css">
+</head>
+<body style="background-image: url('../bg.jpg')">
+<div>
+    <h1>Register</h1><br>
+</div>
+<div>
+    <form id="form" action="../register" method="post">
+        <label for="user">Username</label>
+        <input id="user" name="username" type="text" required>
+        <div style="height: 2px" id="user-div"></div>
+        <br>
+        <label for="pass">Password</label>
+        <input id="pass" name="password" type="password" required>
+        <div style="height: 2px" id="pass-div"></div>
+        <br>
+        <label for="c-pass">Confirm Password</label>
+        <input id="c-pass" name="confirm-password" type="password" required>
+        <div style="height: 2px" id="c-pass-div"></div>
+        <br>
+        <input id="submit" type="submit" value="Register">
+    </form>
+</div>
+<script src="../scripts/register.js"></script>
+</body>
+</html>
